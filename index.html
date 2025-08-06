@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denzel Dave M. Dao-as</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: url('1779c188-9179-45d4-943f-76b6d84eb255.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.4); /* subtle dark overlay for better text visibility */
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      z-index: 1;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: #fff;
+      padding: 2rem;
+    }
+
+    .content h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 5px #000;
+      margin-bottom: 1rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      margin: 0 1rem;
+      color: #fff;
+      font-size: 1.2rem;
+      padding: 0.5rem 1rem;
+      border: 1px solid white;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    .nav-links a:hover {
+      background-color: #ffffffaa;
+      color: #000;
+    }
+
+    @media (max-width: 600px) {
+      .content h1 {
+        font-size: 2rem;
+      }
+
+      .nav-links a {
+        display: block;
+        margin: 0.5rem auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Denzel Dave M. Dao-as</h1>
+    <div class="nav-links">
+      <a href="about.html">About Me</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</body>
+</html>

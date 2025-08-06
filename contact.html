@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me - Denzel</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: url('1779c188-9179-45d4-943f-76b6d84eb255.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 2rem;
+      max-width: 600px;
+      width: 90%;
+      color: white;
+      text-align: center;
+      box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+
+      /* Animation */
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1.2s ease-out forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+    }
+
+    .card h1 {
+      margin-bottom: 0.5rem;
+      font-size: 2rem;
+      text-shadow: 1px 1px 5px black;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #ffffffcc;
+      color: #000;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #fff;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.5rem;
+      }
+
+      .card h1 {
+        font-size: 1.5rem;
+      }
+
+      .card p {
+        font-size: 1rem;
+      }
+
+      .card img {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="card">
+    <img src="81ca22d8-4d98-4d72-8f5e-72b262c6a827.jpg" alt="Denzel Dave M. Dao-as">
+    <h1>Denzel Dave M. Dao-as</h1>
+    <p>
+      I am a BS Criminology student at the University of the Cordilleras. Currently in my first year and soon entering my second year, I enjoy living life with energy and passion. <br><br>
+      My hobbies include playing basketball, Mobile Legends, and the guitar. These activities keep me active, creative, and connected with friends. I believe in continuous growth and enjoying every step of my journey.
+    </p>
+    <a class="back-btn" href="index.html">← Back to Homepage</a>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Certificates & Hobbies</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    .slideshow {
+      position: relative;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      padding: 20px;
+      overflow: hidden;
+      height: 460px;
+    }
+
+    .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .slide.active {
+      opacity: 1;
+      position: relative;
+    }
+
+    .slide img {
+      max-height: 300px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .description {
+      font-size: 16px;
+      color: #555;
+      padding: 0 10px;
+    }
+
+    .nav-button {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      padding: 10px;
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+    }
+
+    .prev {
+      left: 10px;
+    }
+
+    .next {
+      right: 10px;
+    }
+
+    .back-button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background-color: #333;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .back-button:hover {
+      background-color: #555;
+    }
+
+    @media (max-width: 600px) {
+      .slideshow {
+        height: auto;
+      }
+
+      .slide img {
+        max-width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>My Certificates & Hobbies</h1>
+
+    <div class="slideshow">
+      <div class="slide active">
+        <img src="image04.jpg" alt="ROTC Certificate">
+        <p class="description">
+          I already have my ROTC certificate which shows that I completed basic military training under the Reserve Officers’ Training Corps at the University of the Cordilleras. It reflects my discipline, leadership skills and commitment to serving the country.
+        </p>
+      </div>
+
+      <div class="slide">
+        <img src="image2.jpg" alt="First Aid Certificate">
+        <p class="description">
+          I already have my first aid certificate from the University of the Cordilleras, which proves that I was trained to respond to medical emergencies.
+        </p>
+      </div>
+
+      <div class="slide">
+        <img src="image3.jpg" alt="Playing Guitar">
+        <p class="description">
+          Playing the guitar is one of my hobbies. It allows me to express myself through music, relax after a long day, and improve my creativity and focus.
+        </p>
+      </div>
+
+      <button class="nav-button prev" onclick="changeSlide(-1)">❮</button>
+      <button class="nav-button next" onclick="changeSlide(1)">❯</button>
+    </div>
+
+    <a href="index.html" class="back-button">← Back to Home</a>
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".slide");
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove("active");
+        if (i === index) {
+          slide.classList.add("active");
+        }
+      });
+    }
+
+    function changeSlide(direction) {
+      currentSlide += direction;
+      if (currentSlide < 0) {
+        currentSlide = slides.length - 1;
+      } else if (currentSlide >= slides.length) {
+        currentSlide = 0;
+      }
+      showSlide(currentSlide);
+      resetAutoplay();
+    }
+
+    // Autoplay function
+    let autoplayInterval = setInterval(() => {
+      changeSlide(1);
+    }, 5000); // change every 5 seconds
+
+    // Reset autoplay timer when user navigates manually
+    function resetAutoplay() {
+      clearInterval(autoplayInterval);
+      autoplayInterval = setInterval(() => {
+        changeSlide(1);
+      }, 5000);
+    }
+
+    // Initialize
+    showSlide(currentSlide);
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Me</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: #fff;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    .contact-info {
+      background-color: #1f1f1f;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .info-item {
+      margin: 20px 0;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .info-item img {
+      width: 24px;
+      height: 24px;
+      margin-right: 10px;
+    }
+
+    .info-item a {
+      color: #4fc3f7;
+      text-decoration: none;
+    }
+
+    .info-item a:hover {
+      text-decoration: underline;
+    }
+
+    .back-button {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 10px 20px;
+      background-color: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Contact Me</h1>
+
+    <div class="contact-info">
+      <div class="info-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" />
+        <a href="mailto:denzdavedaoas@gmail.com">denzdavedaoas@gmail.com</a>
+      </div>
+
+      <div class="info-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/159/159832.png" alt="Phone" />
+        <a href="tel:+639772389897">0977 238 9897</a>
+      </div>
+
+      <div class="info-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" />
+        <a href="https://facebook.com/denz_daveee" target="_blank">Denzel Dave M. Dao-as</a>
+      </div>
+
+      <div class="info-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" />
+        <a href="https://instagram.com/denz_daveee" target="_blank">@denz_daveee</a>
+      </div>
+    </div>
+
+    <a href="index.html" class="back-button">← Back to Home</a>
+  </div>
+
+</body>
+</html>

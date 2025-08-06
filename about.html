@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me - Denzel</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: url('1779c188-9179-45d4-943f-76b6d84eb255.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 2rem;
+      max-width: 600px;
+      width: 90%;
+      color: white;
+      text-align: center;
+      box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+
+      /* Animation */
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1.2s ease-out forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+    }
+
+    .card h1 {
+      margin-bottom: 0.5rem;
+      font-size: 2rem;
+      text-shadow: 1px 1px 5px black;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #ffffffcc;
+      color: #000;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #fff;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.5rem;
+      }
+
+      .card h1 {
+        font-size: 1.5rem;
+      }
+
+      .card p {
+        font-size: 1rem;
+      }
+
+      .card img {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="card">
+    <img src="81ca22d8-4d98-4d72-8f5e-72b262c6a827.jpg" alt="Denzel Dave M. Dao-as">
+    <h1>Denzel Dave M. Dao-as</h1>
+    <p>
+      I am a BS Criminology student at the University of the Cordilleras. Currently in my first year and soon entering my second year, I enjoy living life with energy and passion. <br><br>
+      My hobbies include playing basketball, Mobile Legends, and the guitar. These activities keep me active, creative, and connected with friends. I believe in continuous growth and enjoying every step of my journey.
+    </p>
+    <a class="back-btn" href="index.html">← Back to Homepage</a>
+  </div>
+</body>
+</html>
